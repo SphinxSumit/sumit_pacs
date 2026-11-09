@@ -1,0 +1,27 @@
+{
+  "name": "sumit-pacs-server",
+  "version": "1.0.0",
+  "description": "Personal DICOM Ingestion SCP & DICOMweb Mini-PACS Server (PostgreSQL Edition)",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dcmjs-dimse": "^0.4.2",
+    "dicom-parser": "^1.8.21",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "@types/pg": "^8.11.10",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.2"
+  }
+}
